@@ -1,0 +1,52 @@
+Document Search and Information Retrieval System - report (2026-12-14 14:23:06)
+
+Settings: top-K 10, scoring TF-IDF, match OR
+
+--- Collection statistics ---
+Documents                    : 737
+Total size                   : 1.38 MB
+Total terms (normalised)     : 155887
+Unique terms (vocabulary)    : 13243
+Terms per document           : min 65, max 1066, average 211.5
+Empty / no-term documents    : 0
+Stopword removal             : on
+--- Index statistics ---
+Posting entries              : 111410 (avg 8.41 per term)
+Hash table                   : 131072 buckets, 12603 used, longest chain 3
+Index memory (estimate)      : 3.30 MB
+Last build time              : 0.0529 s
+Longest posting list         : 's' in 691 documents
+Most frequent terms          : s(3107) said(1338) first(790) england(749) t(710) game(681) year(647) against(636) two(605) time(561)
+--- Per-document statistics ---
+ID     File                                  Bytes      Terms     Unique
+1      athletics/001.txt                      1238        139        108
+2      athletics/002.txt                       902         99         80
+3      athletics/003.txt                      2045        216        158
+4      athletics/004.txt                      1125        115         92
+5      athletics/005.txt                       939        129         97
+6      athletics/006.txt                       811         95         79
+7      athletics/007.txt                       743         90         76
+8      athletics/008.txt                      1287        118         93
+9      athletics/009.txt                      2234        275        203
+10     athletics/010.txt                      1440        159        109
+11     athletics/011.txt                      1139        114         85
+12     athletics/012.txt                      1300        139        109
+13     athletics/013.txt                      1857        197        135
+14     athletics/014.txt                      2796        302        227
+15     athletics/015.txt                       882         92         73
+... 722 more (all documents are written to doc_stats.csv by 'Save report')
+
+--- Last search ---
+Query: football
+Scoring: TF-IDF, match OR
+125 matching document(s); top 10:
+1. [ID 449] football/224.txt  score=5.6884  terms: football
+2. [ID 280] football/055.txt  score=5.3907  terms: football
+3. [ID 339] football/114.txt  score=5.3907  terms: football
+4. [ID 366] football/141.txt  score=5.3907  terms: football
+5. [ID 249] football/024.txt  score=5.0387  terms: football
+6. [ID 422] football/197.txt  score=5.0387  terms: football
+7. [ID 463] football/238.txt  score=5.0387  terms: football
+8. [ID 291] football/066.txt  score=4.6078  terms: football
+9. [ID 433] football/208.txt  score=4.6078  terms: football
+10. [ID 454] football/229.txt  score=4.6078  terms: football

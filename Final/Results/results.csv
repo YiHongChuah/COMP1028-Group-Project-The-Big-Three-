@@ -1,0 +1,11 @@
+rank,doc_id,file,score,matched_terms
+1,449,"football/224.txt",5.6884,"football"
+2,280,"football/055.txt",5.3907,"football"
+3,339,"football/114.txt",5.3907,"football"
+4,366,"football/141.txt",5.3907,"football"
+5,249,"football/024.txt",5.0387,"football"
+6,422,"football/197.txt",5.0387,"football"
+7,463,"football/238.txt",5.0387,"football"
+8,291,"football/066.txt",4.6078,"football"
+9,433,"football/208.txt",4.6078,"football"
+10,454,"football/229.txt",4.6078,"football"

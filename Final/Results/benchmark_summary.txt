@@ -1,0 +1,16 @@
+
+=== Benchmark summary (basic term-frequency scoring, OR semantics) ===
+Documents                     : 737
+Unique indexed terms          : 13243
+Posting entries               : 111410
+Hash-table index memory (est) : 3.30 MB (131072 buckets)
+Linked-list index memory (est): 2.30 MB (1 bucket)
+Index construction time       : 0.0509 s (last build)
+Queries benchmarked           : 12
+Exp A - Linear scan           : avg   24028.69 us | worst   25733.60 us | throughput       42 q/s
+Exp B - Linked-list index     : avg      44.33 us | worst      81.19 us | throughput    22558 q/s
+Exp C - Hash-table index      : avg       6.88 us | worst      14.65 us | throughput   145426 q/s
+Speed-up (Hash vs Linear)     : 3494.4x
+Speed-up (Hash vs LinkedList) : 6.4x
+Speed-up (List vs Linear)     : 542.1x
+All 3 methods identical       : 12 / 12 queries
